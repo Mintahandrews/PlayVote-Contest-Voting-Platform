@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200px" height="200px" viewBox="0 0 200 200" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Avatar Placeholder</title>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect fill="#E2E8F0" x="0" y="0" width="200" height="200" rx="100"></rect>
+        <g transform="translate(50.000000, 40.000000)" fill="#94A3B8">
+            <circle cx="50" cy="30" r="30"></circle>
+            <path d="M0,120 C0,93.490332 22.490332,72 50,72 C77.509668,72 100,93.490332 100,120 L100,120 L0,120 Z"></path>
+        </g>
+    </g>
+</svg>
